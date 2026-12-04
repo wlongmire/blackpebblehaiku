@@ -1,0 +1,22 @@
+---
+// The coming soon page. Its words live in src/data/home.json.
+import home from '../../data/home.json';
+import site from '../../data/site.json';
+---
+<div class="frame">
+  <p class="label">{home.eyebrow}</p>
+  <h1>{home.headline}</h1>
+  <p class="lede">{home.text}</p>
+  <p class="cta"><a class="btn" href={site.newsletterHref}>{home.button}</a></p>
+  <ul class="sections">
+    {home.sections.map((s) => <li><h2>{s.title}</h2><p>{s.text}</p></li>)}
+  </ul>
+</div>
+<style>
+  h1 { font-size: clamp(2.1rem, 6vw, 3.75rem); max-width: 16ch; margin-inline: auto; }
+  .lede { font-size: 1.15rem; color: var(--muted); max-width: 34rem; margin: 1.25rem auto 0; }
+  .cta { margin: 2rem 0 0; }
+  .sections { list-style: none; padding: 2.5rem 0 0; margin: 3.5rem 0 0; border-top: var(--rule); display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
+  h2 { text-transform: uppercase; letter-spacing: .3em; font-size: 1rem; }
+  .sections p { color: var(--muted); margin: 0; }
+</style>

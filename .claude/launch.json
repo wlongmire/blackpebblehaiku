@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "black-pebble-dev", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev", "--", "--port", "4340"], "port": 4340 }
+  ]
+}

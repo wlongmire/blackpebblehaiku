@@ -1,0 +1,17 @@
+/* Palette and type for the whole site live here and only here.
+   Black and white to match the current proof; set the final colors here once the palette is approved. */
+:root {
+  --ink: #111111;
+  --paper: #ffffff;
+  --wash: #f4f4f2;
+  --muted: #55534f;
+  --accent: var(--ink);
+
+  --font-display: 'Gill Sans', 'Gill Sans MT', 'Cabin', system-ui, sans-serif;
+  --font-body: 'Cabin', 'Gill Sans', system-ui, sans-serif;
+
+  --gutter: clamp(1.25rem, 5vw, 3.5rem);
+  --max: 72rem;
+  --radius: 4px;
+  --rule: 3px solid var(--ink);
+}
