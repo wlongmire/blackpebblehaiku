@@ -1,11 +1,6 @@
 # Black Pebble Haiku (coming soon)
 
-## Run it
-
-    npm install
-    npm run dev
-
-`npm run build` writes the finished static site to `dist/`.
+To run or deploy the site, see [README.md](README.md).
 
 ## Where things are
 
