@@ -4,6 +4,8 @@
   --ink: #111111;
   --paper: #ffffff;
   --wash: #f4f4f2;
+  --center: #ebe8e1;   /* the logo panel fill */
+  --frame-bg: #cfd9dc; /* color behind the center column */
   --muted: #55534f;
   --accent: var(--ink);
 
@@ -14,4 +16,5 @@
   --max: 72rem;
   --radius: 4px;
   --rule: 3px solid var(--ink);
+  --side-rule: 10px;   /* thickness of the vertical lines either side of the center column */
 }

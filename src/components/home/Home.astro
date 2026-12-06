@@ -5,6 +5,7 @@ import site from '../../data/site.json';
 ---
 <div class="frame">
   <p class="label">{home.eyebrow}</p>
+  <img class="hero-logo" src="/brand/logo-hero.png" alt={site.name} width="724" height="266" fetchpriority="high" />
   <h1>{home.headline}</h1>
   <p class="lede">{home.text}</p>
   <p class="cta"><a class="btn" href={site.newsletterHref}>{home.button}</a></p>
@@ -13,10 +14,20 @@ import site from '../../data/site.json';
   </ul>
 </div>
 <style>
-  h1 { font-size: clamp(2.1rem, 6vw, 3.75rem); max-width: 16ch; margin-inline: auto; }
-  .lede { font-size: 1.15rem; color: var(--muted); max-width: 34rem; margin: 1.25rem auto 0; }
-  .cta { margin: 2rem 0 0; }
-  .sections { list-style: none; padding: 2.5rem 0 0; margin: 3.5rem 0 0; border-top: var(--rule); display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
-  h2 { text-transform: uppercase; letter-spacing: .3em; font-size: 1rem; }
-  .sections p { color: var(--muted); margin: 0; }
+  /* the full logo in a rounded black outline, filled with the --center color, sized by the window height so the page still fits one screen (724 / 266 = 2.72 is its shape) */
+  .hero-logo { box-sizing: border-box; background: var(--center); border: 3px solid var(--ink); border-radius: 1.25rem; padding: clamp(.5rem, 1.6vh, 1rem) clamp(.75rem, 2.4vh, 1.5rem); width: min(100%, calc(clamp(3.5rem, 15vh, 11rem) * 2.72 + 3rem)); height: auto; margin: 0 auto clamp(.75rem, 3vh, 2rem); }
+  h1 { font-size: clamp(1.4rem, min(4.5vw, 5vh), 2.5rem); max-width: 16ch; margin: 0 auto .4em; }
+  .label { margin-bottom: clamp(.5rem, 2vh, 1rem); }
+  .lede { font-size: clamp(1rem, 2.4vh, 1.15rem); color: var(--muted); max-width: 34rem; margin: 0 auto; }
+  .cta { margin: clamp(1.1rem, 3.5vh, 2rem) 0 0; }
+  .sections { list-style: none; width: 100%; padding: clamp(1rem, 3vh, 2.5rem) 0 0; margin: clamp(1.5rem, 5vh, 3.5rem) 0 0; border-top: var(--rule); display: grid; gap: 1.25rem 2rem; grid-template-columns: repeat(3, 1fr); }
+  .sections h2 { text-transform: uppercase; letter-spacing: .3em; font-size: 1rem; margin-bottom: .35em; }
+  .sections p { color: var(--muted); margin: 0; font-size: .95rem; }
+  @media (max-height: 56rem) { .sections { margin-top: clamp(1rem, 3vh, 2rem); padding-top: .9rem; gap: 1rem 2rem; } .sections h2 { font-size: .9rem; } .sections p { font-size: .85rem; line-height: 1.4; } .lede { font-size: .95rem; } }
+  @media (max-height: 44rem) { .sections p { display: none; } .sections h2 { margin: 0; } }
+  @media (max-width: 40rem) {
+    .sections { gap: .5rem; }
+    .sections h2 { letter-spacing: .18em; font-size: .85rem; margin: 0; }
+    .sections p { display: none; }
+  }
 </style>
