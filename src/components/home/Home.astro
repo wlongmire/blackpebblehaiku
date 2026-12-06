@@ -14,9 +14,10 @@ import site from '../../data/site.json';
   </ul>
 </div>
 <style>
-  /* the full logo in a rounded black outline, filled with the --center color, sized by the window height so the page still fits one screen (724 / 266 = 2.72 is its shape) */
-  .hero-logo { box-sizing: border-box; background: var(--center); border: 3px solid var(--ink); border-radius: 1.25rem; padding: clamp(.5rem, 1.6vh, 1rem) clamp(.75rem, 2.4vh, 1.5rem); width: min(100%, calc(clamp(3.5rem, 15vh, 11rem) * 2.72 + 3rem)); height: auto; margin: 0 auto clamp(.75rem, 3vh, 2rem); }
+  /* the full logo in a rounded panel, filled with the --center color, sized by the window height so the page still fits one screen (724 / 266 = 2.72 is its shape) */
+  .hero-logo { box-sizing: border-box; background: var(--center); border-radius: 1.25rem; padding: clamp(.5rem, 1.6vh, 1rem) clamp(.75rem, 2.4vh, 1.5rem); width: min(100%, calc(clamp(3.5rem, 15vh, 11rem) * 2.72 + 3rem)); height: auto; margin: 0 auto clamp(.75rem, 3vh, 2rem); }
   h1 { font-size: clamp(1.4rem, min(4.5vw, 5vh), 2.5rem); max-width: 16ch; margin: 0 auto .4em; }
+  @media (min-width: 40rem) { h1 { max-width: none; white-space: nowrap; } }
   .label { margin-bottom: clamp(.5rem, 2vh, 1rem); }
   .lede { font-size: clamp(1rem, 2.4vh, 1.15rem); color: var(--muted); max-width: 34rem; margin: 0 auto; }
   .cta { margin: clamp(1.1rem, 3.5vh, 2rem) 0 0; }
